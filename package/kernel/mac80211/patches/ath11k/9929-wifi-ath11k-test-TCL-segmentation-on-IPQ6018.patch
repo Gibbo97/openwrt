@@ -1,0 +1,13 @@
+Subject: [PATCH] wifi: ath11k: test TCL segmentation on IPQ6018
+
+Enable the existing TCL segmentation path for IPQ6018 hardware testing.
+
+--- a/drivers/net/wireless/ath/ath11k/core.c
++++ b/drivers/net/wireless/ath/ath11k/core.c
+@@ -132,5 +132,6 @@
+ 		.hw_rev = ATH11K_HW_IPQ6018_HW10,
+ 		.name = "ipq6018 hw1.0",
++		.tx_tso = true,
+ 		.fw = {
+ 			.dir = "IPQ6018/hw1.0",
+ 			.board_size = 256 * 1024,

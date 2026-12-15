@@ -3326,6 +3326,7 @@ static const struct ppe_data ipq6018_ppe_data = {
 	.num_gmacs		= 5,
 	.mru_mtu_ctrl_stride	= 0x10,
 	.loopback_port		= 6,
+	.first_vport		= 64,
 	.bm_phy_end		= 12,
 	.bm_internal_start	= 13,
 	.bm_group_buf		= 1024,
